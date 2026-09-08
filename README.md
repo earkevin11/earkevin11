@@ -45,13 +45,6 @@
 <tr>
 
 <td align="center" style="padding:10px;">
-  <a href="https://learn.microsoft.com/en-us/users/KevinEar-2742/credentials/8C273DE4AB982FA4">
-    <img src="https://github.com/user-attachments/assets/e790079e-f2db-48cf-ae84-6236f9d014bd" width="110"/><br/>
-    <b>AZ-500</b><br/>
-    Azure Security Engineer
-  </a>
-</td>
-<td align="center" style="padding:10px;">
   <a href="https://learn.microsoft.com/en-us/users/KevinEar-2742/credentials/D7A87322DAEAADE7">
     <img src="https://github.com/user-attachments/assets/b3ccdd91-47ca-4263-a984-cc4b05a1f005" width="110"/><br/>
     <b>AZ-900</b><br/>
@@ -72,6 +65,14 @@
     <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" width="110"/><br/>
     <b>SC-300</b><br/>
     Identity and Access Administrator Associate
+  </a>
+</td>
+
+<td align="center" style="padding:10px;">
+  <a href="https://learn.microsoft.com/en-us/users/KevinEar-2742/credentials/8C273DE4AB982FA4">
+    <img src="https://github.com/user-attachments/assets/e790079e-f2db-48cf-ae84-6236f9d014bd" width="110"/><br/>
+    <b>AZ-500</b><br/>
+    Azure Security Engineer
   </a>
 </td>
 
