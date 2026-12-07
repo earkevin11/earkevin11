@@ -77,6 +77,14 @@
 </td>
 
 <td align="center" style="padding:10px;">
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/KevinEar-2742/1174B1F77470DBE6?sharingId=F07ADFC78BE53963">
+    <img src="https://github.com/user-attachments/assets/780411e0-adf9-4218-b840-de118ef559bf" width="279" height="254" alt="sc-500 badge" width="250"/><br/>
+    <b>SC-500</b><br/>
+    Cloud and AI Security Engineer Associate
+  </a>
+</td>
+
+<td align="center" style="padding:10px;">
   <a href="https://www.credly.com/badges/9fbe72d0-aa94-4893-9469-ec09e0a2fcda">
     <img src="https://github.com/user-attachments/assets/f16cf2a1-0d23-4339-9c78-ddbc17e423a9" width="110"/><br/>
     <b>Security+</b><br/>
